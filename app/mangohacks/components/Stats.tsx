@@ -1,7 +1,7 @@
 "use client"
 
 import { useEffect, useRef, useState } from "react"
-import { CurrencyDollar, Gift, Trophy, UsersThree } from "@phosphor-icons/react"
+import { Gift, Trophy, UsersThree } from "@phosphor-icons/react"
 
 const STATS = [
   { Icon: UsersThree, value: 200, suffix: "", label: "hackers planned" },
@@ -48,7 +48,7 @@ export function Stats() {
     <section className="mx-auto max-w-6xl px-6 pt-10 md:pt-14">
       <div
         ref={ref}
-        className="grid grid-cols-2 divide-cream/10 rounded-3xl bg-night-2 md:grid-cols-3 md:divide-x lg:grid-cols-4"
+        className="grid grid-cols-2 divide-cream/10 rounded-3xl bg-night-2 sm:grid-cols-3 md:divide-x"
       >
         {STATS.map(({ Icon, value, suffix, label }) => (
           <div key={label} className="group flex flex-col items-center px-4 py-7 text-center md:py-10">
@@ -64,23 +64,7 @@ export function Stats() {
             <div className="mt-1 text-sm uppercase tracking-[0.14em] text-cream/60">{label}</div>
           </div>
         ))}
-        <div className="group col-span-2 flex flex-col items-center border-t border-cream/10 px-4 py-7 text-center md:col-span-3 md:py-10 lg:col-span-1 lg:border-t-0">
-          <CurrencyDollar
-            weight="duotone"
-            className="h-7 w-7 text-mango/80 group-hover:animate-wiggle motion-reduce:group-hover:animate-none"
-            aria-hidden
-          />
-          <div className="mt-3 font-display text-3xl font-bold tracking-tight text-cream [font-stretch:90%] md:text-4xl">
-            Up to $251K
-          </div>
-          <div className="mt-1 text-sm uppercase tracking-[0.14em] text-cream/60">potential platform credits*</div>
-        </div>
       </div>
-      <p className="mx-auto mt-5 max-w-3xl text-center text-sm leading-relaxed text-cream/75">
-        *Up to $251,000 in Adaption platform credits if 200 attendees redeem our referral link,
-        including a $1,000 prize. Credits, not cash, and not guaranteed until redeemed.
-        Separately, participants can claim 200 free first-year .XYZ domains.
-      </p>
     </section>
   )
 }
