@@ -30,10 +30,4 @@ export const organizers: Organizer[] = [
     linkedin: "https://www.linkedin.com/in/kushalappa12/",
     affiliation: ECILY,
   },
-  {
-    name: "Darren Chen",
-    photo: "/mangohacks/organizers/darren-chen.png",
-    focus: "Planning · Finance",
-    bio: "Plans the event, manages finances, and leads sponsor outreach.",
-  },
 ]
